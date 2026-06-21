@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profil Saya</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap');
+
+        body {
+            font-family: 'Roboto', sans-serif;
+            background: #1a1a1a;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            color: #fff;
+        }
+
+        .profile-container {
+            background: #262626;
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: 0 15px 25px rgba(0, 0, 0, 0.5);
+            text-align: center;
+            max-width: 400px;
+            width: 90%;
+            color: #fff;
+            border: 2px solid #00e5ff;
+        }
+
+        .profile-picture {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin-bottom: 20px;
+            border: 4px solid #00e5ff;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        h1 {
+            margin: 0 0 10px;
+            font-size: 28px;
+            font-weight: 700;
+            color: #00e5ff;
+            text-shadow: 0 0 5px #00e5ff;
+        }
+
+        h2 {
+            margin: 10px 0;
+            font-size: 22px;
+            font-weight: 600;
+            color: #00e5ff;
+            text-shadow: 0 0 5px #00e5ff;
+        }
+
+        h3 {
+            margin: 10px 0;
+            font-size: 20px;
+            font-weight: 500;
+            color: #00e5ff;
+            text-shadow: 0 0 5px #00e5ff;
+        }
+
+        p {
+            line-height: 1.6;
+            font-size: 18px;
+            color: #fff;
+            margin-bottom: 15px;
+        }
+
+        .info-list {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            text-align: left;
+        }
+
+        .info-list li {
+            margin-bottom: 10px;
+            font-size: 16px;
+            color: #fff;
+            line-height: 1.6;
+        }
+
+        .info-list li span {
+            font-weight: bold;
+            color: #00e5ff;
+            display: inline-block;
+            width: 100px;
+        }
+
+        .info-list li::before {
+            content: '•';
+            color: #00e5ff;
+            font-weight: bold;
+            display: inline-block;
+            width: 1em;
+            margin-left: -1em;
+            margin-right: 5px;
+        }
+
+        button {
+            background: #00e5ff;
+            color: #1a1a1a;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 25px;
+            cursor: pointer;
+            font-size: 16px;
+            transition: background 0.3s, transform 0.3s;
+        }
+
+        button:hover {
+            background: #00b3cc;
+            transform: translateY(-3px);
+        }
+    </style>
+</head>
+<body>
+    <div class="profile-container">
+        <img src="Assets/images/profil.jpg" alt="Foto Profil" class="profile-picture">
+        <h1>Haiii !...</h1>
+        <h2>Tak Kenal Maka Tak Sayang ^_^</h2>
+        <h3>Kenalan Yuk !...</h3>
+        <ul class="info-list">
+            <li><span>Nama :</span> M. Lidikri</li>
+            <li><span>Tanggal Lahir :</span> 15 Mei 2005</li>
+            <li><span>Alamat :</span> Pule Rt2/Rw1 Mayong Jepara</li>
+            <li><span>Status :</span> Masih Jomblo dari Lahir, Minat? Chat!</li>
+            <li><span>Pekerjaan :</span> Mahasiswa Politeknik Balekambang</li>
+            <li><span>Hobi :</span> Menyanyi</li>
+            <li><span>Email :</span> muhammadlidzikri555@gmail.com</li>
+            <li><span>Telepon :</span> 0889-0125-8162</li>
+        </ul>
+        <button id="reset-game">Kembali</button>
+    </div>
+    <script src="Assets/JS/profil.js"></script>
+</body>
+</html>
